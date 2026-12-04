@@ -3,10 +3,11 @@
 #### Teacher: Giorgio Richelli - [giorgio.richelli@uniroma1NOSPAM.it](mailto:giorgio.richelli@uniroma1NOSPAM.it)
 
 ## NEWS
-A draft of the project for the 2026/2027 academic year has been uploaded to Google Drive. 
+A draft of the project for the 2026/2027 academic year has been uploaded to Google Drive.
+
 On Wednesday, Dec. 9th, there will be a Q&A session to finalize it and address any potential issues.
 
-Class Timetable:
+### Class Timetable:
 - Monday h.08:00/10:00- Aula 201 (Ed. D, V.le Regina Elena)
 - Wednesday h.14:00/17:00 - Aula 2 (Via del Castro Laurenziano)
 
