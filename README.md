@@ -4,8 +4,8 @@
 
 ## NEWS
 
-** Contrary to what was previously announced, it appears that the buildings on Viale Regina Elena will be closed on Monday, December 7.
-As a result, Monday's class is canceled, and our next CSaP lecture will take place on Wednesday, December 9. **
+**Contrary to what was previously announced, it appears that the buildings on Viale Regina Elena will be closed on Monday, December 7.
+As a result, Monday's class is canceled, and our next CSaP lecture will take place on Wednesday, December 9.**
 
 A draft of the project for the 2026/2027 academic year has been uploaded to Google Drive.
 
