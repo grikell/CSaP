@@ -4,12 +4,10 @@
 
 ## NEWS
 
-**Contrary to what was previously announced, it appears that the buildings on Viale Regina Elena will be closed on Monday, December 7.
-As a result, Monday's class is canceled, and our next CSaP lecture will take place on Wednesday, December 9.**
+Completing the OPIS questionnaire is a prerequisite for registering for the exam. 
+The code for CSAP is **AEHPW4ZF**
 
-A draft of the project for the 2026/2027 academic year has been uploaded to Google Drive.
-
-On Wednesday, Dec. 9th, there will be a Q&A session to finalize it and address any potential issues.
+The specs of project for the 2026/2027 academic year have been uploaded to Google Drive.
 
 ### Class Timetable:
 - Monday h.08:00/10:00- Aula 201 (Ed. D, V.le Regina Elena)
@@ -69,7 +67,7 @@ The project code must correctly compile and execute in the required software env
 
 Each exam session may have a different project. All detailed specifications will be posted on the Google Group.
 
-The project can be done in a team of max. two persons **and it must constitute an original creation**. Therefore it is not possible to share parts of the code, or copy contents from other sources. 
+The project can be done in a team of max. two persons <ins>which must attend the same exam session</ins>.  **The project must constitute an original creation**. Therefore it is not possible to share parts of the code, or copy contents from other sources. 
 However, discussions between students, exchanges of ideas, use of mailing lists, chats, and in general everything that helps the student to learn are legitimate and appreciated (in case of doubts regarding which forms of collaboration are considered legitimate or not, it is better to explicitly ask for clarification).
 
 **The code and the docs for the project must be sent by email a week before the session where it will be reviewed/discussed**.
