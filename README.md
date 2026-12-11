@@ -4,10 +4,10 @@
 
 ## NEWS
 
-Completing the OPIS questionnaire is a prerequisite for registering for the exam. 
+- December 9th is the last lesson of the course.
+- Completing the OPIS questionnaire is a prerequisite for registering for the exam. 
 The code for CSAP is **AEHPW4ZF**
-
-The specs of project for the 2026/2027 academic year have been uploaded to Google Drive.
+- The specs of project for the 2026/2027 academic year have been uploaded to Google Drive.
 
 ### Class Timetable:
 - Monday h.08:00/10:00- Aula 201 (Ed. D, V.le Regina Elena)
